@@ -1,0 +1,6 @@
+{
+  "name": "NEO TRENDZ",
+  "description": "Technology-led multi-category lifestyle e-commerce storefront and connected administrative dashboard prototype for Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
